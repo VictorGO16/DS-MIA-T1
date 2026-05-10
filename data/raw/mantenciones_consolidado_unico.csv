@@ -1,0 +1,224 @@
+﻿Modelo general,Version,Kilometraje,Costo mantencion,Archivo origen
+Chevrolet Groove,Groove,5000,189000,Chevrolet_Groove_mantenciones.csv
+Chevrolet Groove,Groove,10000,189000,Chevrolet_Groove_mantenciones.csv
+Chevrolet Groove,Groove,20000,354000,Chevrolet_Groove_mantenciones.csv
+Chevrolet Groove,Groove,30000,281000,Chevrolet_Groove_mantenciones.csv
+Chevrolet Groove,Groove,40000,330000,Chevrolet_Groove_mantenciones.csv
+Chevrolet Groove,Groove,50000,189000,Chevrolet_Groove_mantenciones.csv
+Chevrolet Groove,Groove,60000,424000,Chevrolet_Groove_mantenciones.csv
+Chevrolet Groove,Groove,70000,189000,Chevrolet_Groove_mantenciones.csv
+Chevrolet Groove,Groove,80000,330000,Chevrolet_Groove_mantenciones.csv
+Chevrolet Groove,Groove,90000,281000,Chevrolet_Groove_mantenciones.csv
+Chevrolet Groove,Groove,100000,375000,Chevrolet_Groove_mantenciones.csv
+Chevrolet Groove,Groove,110000,189000,Chevrolet_Groove_mantenciones.csv
+Chevrolet Groove,Groove,120000,405000,Chevrolet_Groove_mantenciones.csv
+Ford Territory,Territory,10000,414592,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,10000,406272,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,10000,449112,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,20000,398965,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,20000,387788,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,20000,429319,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,30000,422212,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,30000,377944,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,30000,418047,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,40000,649811,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,40000,892156,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,40000,939399,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,50000,410355,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,50000,389183,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,50000,440710,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,60000,593294,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,60000,543314,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,60000,589129,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,70000,414592,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,70000,406272,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,70000,444947,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,80000,422884,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,80000,407423,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,80000,453238,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,90000,438158,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,90000,391034,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,90000,433993,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,100000,710284,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,100000,674831,Ford_Territory_mantenciones.csv
+Ford Territory,Territory,100000,740638,Ford_Territory_mantenciones.csv
+GWM Jolion,GWM Jolion FULL,10000,338990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion FULL,20000,484990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion FULL,30000,338990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion FULL,40000,609990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion FULL,50000,338990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion FULL,60000,474990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion FULL,70000,338990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion FULL,80000,609990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion FULL,90000,338990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion STD,10000,244990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion STD,20000,384990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion STD,30000,244990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion STD,40000,514990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion STD,50000,244990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion STD,60000,384990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion STD,70000,264990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion STD,80000,514990,GWM_Jolion_mantenciones.csv
+GWM Jolion,GWM Jolion STD,90000,244990,GWM_Jolion_mantenciones.csv
+MG ZS,MG ZS AT,10000,217990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS AT,20000,319990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS AT,30000,217990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS AT,40000,463990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS AT,50000,217990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS AT,60000,602990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS AT,70000,217990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS AT,80000,463990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS AT,90000,217990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS AT,100000,319990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS AT,110000,217990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS AT,120000,748990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS MT,10000,217990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS MT,20000,319990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS MT,30000,217990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS MT,40000,463990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS MT,50000,217990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS MT,60000,564990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS MT,70000,217990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS MT,80000,463990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS MT,90000,217990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS MT,100000,319990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS MT,110000,217990,MG_ZS_mantenciones.csv
+MG ZS,MG ZS MT,120000,748990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS HEV,10000,175990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS HEV,20000,237990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS HEV,30000,175990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS HEV,40000,315990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS HEV,50000,175990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS HEV,60000,410990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS HEV,70000,175990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS HEV,80000,382990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS HEV,90000,203990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS HEV,100000,480990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS HEV,110000,175990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS HEV,120000,481990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 CVT,10000,217990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 CVT,20000,249990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 CVT,30000,217990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 CVT,40000,327990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 CVT,50000,217990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 CVT,60000,434990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 CVT,70000,217990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 CVT,80000,372990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 CVT,90000,217990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 CVT,100000,486990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 CVT,110000,217990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 CVT,120000,505990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 MT,10000,217990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 MT,20000,249990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 MT,30000,217990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 MT,40000,327990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 MT,50000,217990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 MT,60000,425990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 MT,70000,217990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 MT,80000,372990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 MT,90000,217990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 MT,100000,486990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 MT,110000,217990,MG_ZS_mantenciones.csv
+MG ZS,NEW MG ZS ICE 2026 MT,120000,497990,MG_ZS_mantenciones.csv
+Mazda CX-5,CX-5 FULL,10000,394990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 FULL,20000,453990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 FULL,30000,394990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 FULL,40000,499990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 FULL,50000,394990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 FULL,60000,683990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 FULL,70000,394990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 FULL,80000,499990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 FULL,90000,394990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 STD,10000,299990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 STD,20000,338990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 STD,30000,289990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 STD,40000,484990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 STD,50000,289990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 STD,60000,588990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 STD,70000,299990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 STD,80000,464990,Mazda_CX5_mantenciones.csv
+Mazda CX-5,CX-5 STD,90000,299990,Mazda_CX5_mantenciones.csv
+Raize,Raize,10000,209990,Raize_mantenciones.csv
+Raize,Raize,20000,224990,Raize_mantenciones.csv
+Raize,Raize,30000,209990,Raize_mantenciones.csv
+Raize,Raize,40000,299990,Raize_mantenciones.csv
+Raize,Raize,50000,209990,Raize_mantenciones.csv
+Raize,Raize,60000,224990,Raize_mantenciones.csv
+Raize,Raize,70000,209990,Raize_mantenciones.csv
+Raize,Raize,80000,434990,Raize_mantenciones.csv
+Raize,Raize,90000,209990,Raize_mantenciones.csv
+Raize,Raize,100000,324990,Raize_mantenciones.csv
+Raize,Raize,110000,209990,Raize_mantenciones.csv
+Raize,Raize,120000,299990,Raize_mantenciones.csv
+Raize,Raize,130000,209990,Raize_mantenciones.csv
+Raize,Raize,140000,224990,Raize_mantenciones.csv
+Raize,Raize,150000,209990,Raize_mantenciones.csv
+Raize,Raize,160000,449990,Raize_mantenciones.csv
+Sonet,Sonet QY 1.5,15000,337990,Sonet_mantenciones.csv
+Sonet,Sonet QY 1.5,30000,370990,Sonet_mantenciones.csv
+Sonet,Sonet QY 1.5,45000,390990,Sonet_mantenciones.csv
+Sonet,Sonet QY 1.5,60000,523990,Sonet_mantenciones.csv
+Sonet,Sonet QY 1.5,75000,337990,Sonet_mantenciones.csv
+Sonet,Sonet QY 1.5,90000,378990,Sonet_mantenciones.csv
+Sonet,Sonet QY 1.5,105000,405990,Sonet_mantenciones.csv
+Sonet,Sonet QY 1.5,120000,424990,Sonet_mantenciones.csv
+TIGGO 2,TIGGO 2,10000,229990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2,20000,219990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2,30000,369990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2,40000,289990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2,50000,609990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2,60000,359990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2,70000,229990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2,80000,289990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2,90000,369990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2,100000,614990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI CVT,10000,234990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI CVT,20000,214990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI CVT,30000,284990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI CVT,40000,514990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI CVT,50000,524990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI CVT,60000,264990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI CVT,70000,234990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI CVT,80000,279990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI CVT,90000,284990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI CVT,100000,504990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI MT,10000,234990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI MT,20000,214990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI MT,30000,374990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI MT,40000,279990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI MT,50000,524990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI MT,60000,354990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI MT,70000,234990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI MT,80000,279990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI MT,90000,374990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 Classic 1.5 EVI MT,100000,504990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.0T CVT,10000,224990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.0T CVT,20000,214990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.0T CVT,30000,274990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.0T CVT,40000,524990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.0T CVT,50000,349990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.0T CVT,60000,264990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.0T CVT,70000,224990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.0T CVT,80000,289990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.0T CVT,90000,274990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.0T CVT,100000,334990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI CVT,10000,234990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI CVT,20000,214990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI CVT,30000,284990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI CVT,40000,514990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI CVT,50000,524990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI CVT,60000,264990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI CVT,70000,234990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI CVT,80000,279990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI CVT,90000,284990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI CVT,100000,504990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI MT,10000,234990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI MT,20000,214990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI MT,30000,374990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI MT,40000,279990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI MT,50000,524990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI MT,60000,354990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI MT,70000,234990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI MT,80000,279990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI MT,90000,374990,TIGGO2_mantenciones.csv
+TIGGO 2,TIGGO 2 PRO 1.5 EVI MT,100000,504990,TIGGO2_mantenciones.csv
